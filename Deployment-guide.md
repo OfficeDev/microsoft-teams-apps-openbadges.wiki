@@ -1,13 +1,4 @@
-
-# Deployment guide
-
-  
-
-  
-
 **Prerequisites**
-
-  
 
 To begin, you will need:
 
