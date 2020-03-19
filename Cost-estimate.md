@@ -1,9 +1,8 @@
-
 ## Assumptions
 
 The estimate below assumes:
 
--   100 users in the team.
+-   100 users in a team
 
 ## SKU recommendations
 
@@ -24,13 +23,13 @@ The recommended SKU for a production environment is:
 
 Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 16 March 2020, for the West US 2 region.
 
-Use the [Azure Pricing Calculator](https://azure.com/e/c3bb51eeb3284a399ac2e9034883fcfa) to model different service tiers and usage patterns.
+Use the [Azure Pricing Calculator](https://azure.com/e/9db74e6e75fc4b9ba1e40375cd93d83c) to model different service tiers and usage patterns.
 
 |**Resource**|**Tier**|**Load**|**Monthly price**|
 |--------------------------|-----------------|-------------------------|--------------------------------------
 |Bot Channels Registration|F0|N/A|Free|
-|App Service Plan|S1 |744 hours|$74.40|
+|App Service Plan|S1 |744 hours|$73.00|
 |App Service (Bot)|-||(charged to App Service Plan)|
-|Application Insights (Bot)|||(free up to 5 GB)|
-|Key Vault|||$0.18|
-|Total|||$74.58|
+|Application Insights (Bot)||up to 5 GB|(free up to 5 GB)|
+|Key Vault||up to 60,000 requests|$0.18|
+|Total|||$73.18|
