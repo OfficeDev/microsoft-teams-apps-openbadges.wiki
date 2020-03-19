@@ -1,12 +1,16 @@
-The application has messaging extension capability to invoke task module.
-
-The application has following main components –
-
 ## Open Badges app
 
-- The app service implements the Bot experience by providing end points for user communication. The app service hosts the react app to render as HTML based task module for bot.
+### About Badgr
 
-- Generic OAuth 2 service provider from Azure bot service for user authentication using Badgr service
+- Application leverages Badgr APIs for user authentication and managing user badges. Additional information on Badgr can be found [here](https://badgr.org/open-badges/)
+
+- Badgr follow OAuth2.0 authentication mechanism which is also supported by Azure bot OAuth connection providers. 
+
+- App connects with Azure key vault to access Badgr owner account details (it is recommended to use service account which has owner permission in issuer group). 
+
+### Open Badges app template
+
+- The app service implements the Bot experience by providing end points for user communication. The app service hosts the react app in order to Award and list user badges in task module. 
 
 - App endpoint is registered as messaging end point in bot registration portal and provides an endpoint /api/messages to process bot requests/response.
 
