@@ -8,6 +8,15 @@
 
 - App connects with Azure key vault to access Badgr owner account details (it is recommended to use service account which has owner permission in issuer group). 
 
+
+Open Badges app template integrates with Badgr site to provide ability in Microsoft Teams to create badges, award them to team members and view badges received. It has following personas 
+
+1. **Owner –** can add/remove members and badges along with awarding badges to members
+
+2. **Editor -** can create badge and award badges to user.
+
+3. **Staff members –** can view and award badges provided in an issuer group
+
 ### Open Badges app template
 
 - The app service implements the Bot experience by providing end points for user communication. The app service hosts the react app in order to Award and list user badges in task module. 
