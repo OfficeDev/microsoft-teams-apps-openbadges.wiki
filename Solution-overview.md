@@ -34,14 +34,14 @@ Open Badges app template integrates with Badgr site to provide ability in Micros
 
 Open Badges leverages below Badgr APIs for authorization and various scenarios. 
 
-|**Use cases**|**EndPoint**|
-|---|-|
+|**Use cases**|**Endpoint**|
+| ---| -|
 | Get user profile | https://api.badgr.io/v2/users/self|
 | Base Url| https://api.badgr.io|
-|Get issuer| https://api.badgr.io/v2/issuers/issuerentityId|
-|Get earner badges|https://api.badgr.io/v1/earner/badges|
-|Award badge to users|https://api.badgr.io/v1/issuer/issuers/{issuerentityId}/badges/{BadgeClassId}/batchAssertions|
-|Get issuer group detail|https://api.badgr.io/v2/issuers/issuerentityId|
-|Add user in issuer group|https://api.badgr.io/v1/issuer/issuers/{issuerentityId}/staff|
-|Get user access token|https://api.badgr.io/v2/auth/tokens|
-|Revoke user access token|https://api.badgr.io/v2/auth/tokens/entityid|
+| Get issuer| https://api.badgr.io/v2/issuers/issuerentityId|
+| Get earner badges| https://api.badgr.io/v1/earner/badges|
+| Award badge to users| https://api.badgr.io/v1/issuer/issuers/{issuerentityId}/badges/{BadgeClassId}/batchAssertions|
+| Get issuer group detail| https://api.badgr.io/v2/issuers/issuerentityId|
+| Add user in issuer group| https://api.badgr.io/v1/issuer/issuers/{issuerentityId}/staff|
+| Get user access token| https://api.badgr.io/v2/auth/tokens|
+| Revoke user access token| https://api.badgr.io/v2/auth/tokens/entityid|
