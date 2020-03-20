@@ -24,8 +24,8 @@ To begin, you will need:
     - If this is the first time you are setting up an account in Badgr, then please Sign up
     - Sign in to [Badgr website](https://badgr.com/auth/login) with user account (aka super user)
 
-2. After successful sign in, go to [Issuer](https://badgr.com/issuers) and [Create Issuer](https://support.badgr.com/portal/kb/articles/creating-an-issuer-and-ba)
-    - Please add details
+2. After successful sign in, please go to [Issuer](https://badgr.com/issuers) menu and add Create new issuer. For more help, please [refer](https://support.badgr.com/portal/kb/articles/creating-an-issuer-and-ba)
+    - Please add details in Issuer form
         - Name (for e.g. Fabrikam University)
         - Website URL (for e.g. https://www.fabrikam.com/)
         - Contact Email - please select the same email account you have signed up
