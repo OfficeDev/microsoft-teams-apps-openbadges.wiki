@@ -1,13 +1,12 @@
 ## Open Badges app
 
-### About Badgr
+### Badgr integration
 
 - Application leverages Badgr APIs for user authentication and managing user badges. Additional information on Badgr can be found [here](https://badgr.org/open-badges/)
 
 - Badgr follow OAuth2.0 authentication mechanism which is also supported by Azure bot OAuth connection providers. 
 
 - App connects with Azure key vault to access Badgr owner account details (it is recommended to use service account which has owner permission in issuer group). 
-
 
 Open Badges app template integrates with Badgr site to provide ability in Microsoft Teams to create badges, award them to team members and view badges received. It has following personas 
 
@@ -17,7 +16,7 @@ Open Badges app template integrates with Badgr site to provide ability in Micros
 
 3. **Staff members –** can view and award badges provided in an issuer group
 
-### Open Badges app template
+### Azure solution
 
 - The app service implements the Bot experience by providing end points for user communication. The app service hosts the react app in order to Award and list user badges in task module. 
 
@@ -29,11 +28,13 @@ Open Badges app template integrates with Badgr site to provide ability in Micros
 
 - **Badgr:** Application leverages Badgr REST APIs to show and award badges. All API calls are done from app service backend using access token.
 
-![Solution Overview](/wiki/images/<TODO>)
+- Application reads the team members from [roster](https://docs.microsoft.com/en-us/microsoftteams/platform/bots/how-to/get-teams-context?tabs=dotnet#fetching-the-roster-or-user-profile) to select team members while awarding badges
+
+[[/Images/Solution_overview.png|Solution Overview architecture diagram]]
 
 ## Badgr APIs
 
-Open badges leverages below Badgr APIs for authorization and various scenarios. 
+Open Badges leverages below Badgr APIs for authorization and various scenarios. 
 
 |**Use cases**|**EndPoint**|
 |-|-|
