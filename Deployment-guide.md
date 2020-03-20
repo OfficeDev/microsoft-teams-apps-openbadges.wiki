@@ -26,7 +26,7 @@ To begin, you will need:
 
 2. After successful sign in, please go to [Issuer](https://badgr.com/issuers) menu and add Create new issuer. For more help, please [refer](https://support.badgr.com/portal/kb/articles/creating-an-issuer-and-ba)
     - Please add details in Issuer form
-        - Name (for e.g. Fabrikam University)
+        - Name (for e.g. Fabrikam University). Please make sure that the issuer name is not used before to avoid unwanted conflicts. 
         - Website URL (for e.g. https://www.fabrikam.com/)
         - Contact Email - please select the same email account you have signed up
         - Description - Add your group description 
@@ -35,9 +35,6 @@ To begin, you will need:
 
 3. We recommend to [create few badges](https://support.badgr.com/portal/kb/articles/creating-badges-as-an-issuer-in-badgr) after this step. These badges will be available for all users in your company once they sign in via Open Badges teams application. 
         - _tip_: Please upload badges images instead of random images
-    - Please copy the Create Badge URL as it will be used in further steps
-
-    [[/Images/CreateBadgeUrl.PNG|Create badge url]]
 
 4. Client Id and client secret from Badgr
 	 - To get client id and client secret, please send email to Badgr support team with following details 
@@ -57,7 +54,6 @@ To begin, you will need:
 By this time, you should have following details : 
  - User account and password of Issuer owner 
  - Issuer name
- - Create Badge URL
  
 ## Step 2: Register Azure Active Directory applications
 
@@ -146,8 +142,6 @@ You now have an application registered in Microsoft Azure Active Directory.
 	f. **Superuser  username**: User need to provide issuer group owners user id (Owner account used in Step 1)
 
 	g. **Superuser Password**: User need to provide issuer group owners password (Owner account password used in Step 1)
-
-	h. **Create badge URL**:  From step 1
   
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUID are exactly 36 characters.
 
