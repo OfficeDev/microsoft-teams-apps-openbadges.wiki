@@ -204,9 +204,9 @@ Create Teams app package:
 
 - developer.termsOfUseUrl
 
-4. Change the <<botId>> placeholder to your Azure Active Directory application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
+4. Change the `<<botId>>` placeholder to your Azure Active Directory application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
-5. In the "validDomains" section, replace the <<appDomain>> with your bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "contosoBadgr" as the base name, change the placeholder to contosoBadgr.azurewebsites.net.
+5. In the "validDomains" section, replace the `<<appDomain>>` with your bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "contosoBadgr" as the base name, change the placeholder to contosoBadgr.azurewebsites.net.
 
 [[/Images/Manifest.PNG|Teams manifest folder]]
 
