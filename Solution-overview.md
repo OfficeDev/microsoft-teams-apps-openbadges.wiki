@@ -30,7 +30,7 @@ Open Badges app template integrates with Badgr site to provide ability in Micros
 
 - Application reads the team members from [roster](https://docs.microsoft.com/en-us/microsoftteams/platform/bots/how-to/get-teams-context?tabs=dotnet#fetching-the-roster-or-user-profile) to select team members while awarding badges
 
-[[/Images/Solution_overview.png|Solution Overview architecture diagram]]
+[[/Images/Solution_overview.PNG|Solution Overview architecture diagram]]
 
 ## Badgr APIs
 
