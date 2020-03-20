@@ -37,7 +37,7 @@ Open Badges leverages below Badgr APIs for authorization and various scenarios.
 |**Use cases**|**EndPoint**|
 |---|-|
 | Get user profile | https://api.badgr.io/v2/users/self|
-|Base Url|https://api.badgr.io|
+| Base Url| https://api.badgr.io|
 |Get issuer| https://api.badgr.io/v2/issuers/issuerentityId|
 |Get earner badges|https://api.badgr.io/v1/earner/badges|
 |Award badge to users|https://api.badgr.io/v1/issuer/issuers/{issuerentityId}/badges/{BadgeClassId}/batchAssertions|
