@@ -35,7 +35,7 @@ Open Badges app template integrates with Badgr site to provide ability in Micros
 Open Badges leverages below Badgr APIs for authorization and various scenarios. 
 
 |**Use cases**|**EndPoint**|
-|-|-|
+|---|-|
 | Get user profile | https://api.badgr.io/v2/users/self|
 |Base Url|https://api.badgr.io|
 |Get issuer| https://api.badgr.io/v2/issuers/issuerentityId|
