@@ -18,14 +18,14 @@ To begin, you will need:
 
 - A copy of the Badgr app GitHub repo [URL](https://github.com/OfficeDev/microsoft-teams-apps-openbadge)
 
-## Step 1 : Register Badgr 
+## Step 1 : Set up Badgr registration
 
 1. User account to sign in [Badgr website](https://badgr.com/) 
     - If this is the first time you are setting up an account in Badgr, then please Sign up
     - Sign in to [Badgr website](https://badgr.com/auth/login) with user account (aka super user)
 
-2. After successful sign in, go to [Issuer](https://badgr.com/issuers) and [Create Issuer](https://support.badgr.com/portal/kb/articles/creating-an-issuer-and-ba)
-    - Please add details
+2. After successful sign in, please go to [Issuer](https://badgr.com/issuers) menu and add Create new issuer. For more help, please [refer](https://support.badgr.com/portal/kb/articles/creating-an-issuer-and-ba)
+    - Please add details in Issuer form
         - Name (for e.g. Fabrikam University)
         - Website URL (for e.g. https://www.fabrikam.com/)
         - Contact Email - please select the same email account you have signed up
@@ -37,7 +37,7 @@ To begin, you will need:
         - _tip_: Please upload badges images instead of random images
     - Please copy the Create Badge URL as it will be used in further steps
 
-    [[/Images/CreateBadgeUrl.png|Create badge url]]
+    [[/Images/CreateBadgeUrl.PNG|Create badge url]]
 
 4. Client Id and client secret from Badgr
 	 - To get client id and client secret, please send email to Badgr support team with following details 
@@ -55,11 +55,11 @@ To begin, you will need:
      - Please copy and save the client id and secret as it will be used while setting up the authentication in later steps
 
 By this time, you should have following details : 
- - User account and passowrd of Issuer owner 
+ - User account and password of Issuer owner 
  - Issuer name
  - Create Badge URL
  
-## Step 1: Register Azure Active Directory applications
+## Step 2: Register Azure Active Directory applications
 
 1. Open the Azure Active Directory panel in the Azure portal. If you are not in the correct tenant, click Switch directory to switch to the correct tenant. (For instruction on creating a tenant, see Access the portal and create a tenant.)
  
@@ -73,7 +73,7 @@ By this time, you should have following details :
 
 - Select the Supported account type as Accounts in any organizational directory.
 
-[[Images/RegistrationPage.png| Azure AD registration page]]
+[[Images/RegistrationPage.PNG| Azure AD registration page]]
 
 - For the Redirect URI
 
@@ -89,7 +89,7 @@ By this time, you should have following details :
 
 - Also record the Directory (tenant) ID value. You will also use this to register this application with your bot.
 
-[[/Images/OverviewPage.png|Registration overview page]]
+[[/Images/OverviewPage.PNG|Registration overview page]]
 
 5. In the navigation pane, click Certificates & secrets to create a secret for your application.
 
@@ -184,17 +184,17 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
     d. For Client secret, enter the secret that you have received from Badgr team.
 
-    e. For Authorization URL, (https://badgr.io/auth/oauth2/authorize) use this URL.
+    e. For Authorization URL, use https://badgr.io/auth/oauth2/authorize 
 
-    f. For Token URL, (https://api.badgr.io/o/token) use this URL.
+    f. For Token URL, use https://api.badgr.io/o/token
 
-    g. For Refresh URL, (https://api.badgr.io/o/token) use this URL.
+    g. For Refresh URL, use https://api.badgr.io/o/token
 
     h. For Scopes, enter the names of the permission you chose from application registration: rw:backpack rw:profile rw:issuer
 
 5. Click Save.
 
-## Step 4: Create the Teams app packages
+## Step 5: Create the Teams app packages
 
 Create Teams app package:
 
@@ -214,7 +214,7 @@ Create Teams app package:
 
 5. In the "validDomains" section, replace the <<appDomain>> with your bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "contosoBadgr" as the base name, change the placeholder to contosoBadgr.azurewebsites.net.
 
-[[/Images/Manifest.png|Teams manifest]]
+[[/Images/Manifest.PNG|Teams manifest folder]]
 
 6. Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 
@@ -222,13 +222,13 @@ Create Teams app package:
 
 - Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-## Step 5: Run the apps in Microsoft Teams
+## Step 6: Run the apps in Microsoft Teams
 
 1. If your tenant has sideloading apps enabled, you can install your app by following the instructions [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 
 2. You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
 
-3. Install the end-user app (the OpenBadges-enduser.zip package) to your users.
+3. Install the end-user app (the OpenBadges.zip package) to your users.
 
 # Troubleshooting
 
