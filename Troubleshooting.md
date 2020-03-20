@@ -1,9 +1,3 @@
-  
-
-## Troubleshooting
-
-  
-
 ### **Generic possible issues**
 
 **1. Bot returns 'You are not authorized to access this Bot. Please contact administrator.'**
