@@ -11,9 +11,9 @@ Using the Open Badges app template in Microsoft teams, Users can create and awar
 
 The awarded badges are recorded in the recipient's Badgr profile which is secure, portable and easily shareable.
 
-[[/Images/OpenBadges_1.png|Award badge screen]]
+[[/Images/Open_Badges_01.png|Award badge screen]]
 
-[[/Images/OpenBadges_2.png|User award adaptive card screen]]
+[[/Images/Open_Badges_02.png|User award adaptive card screen]]
 
 - [Solution overview](Solution-Overview)
 
