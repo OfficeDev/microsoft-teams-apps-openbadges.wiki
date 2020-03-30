@@ -170,7 +170,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 4. Fill in the form as follows:
 
-    a. For Name, enter "OAuth". You'll use it in your bot code.
+    a. For Name, enter "BadgrAuth". You'll use it in your bot code.
 
     b. For Service Provider, select Generic Oauth 2. 
 
