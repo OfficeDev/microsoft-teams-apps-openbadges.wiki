@@ -36,7 +36,7 @@ To begin, you will need:
 3. We recommend to [create few badges](https://support.badgr.com/portal/kb/articles/creating-badges-as-an-issuer-in-badgr) after this step. These badges will be available for all users in your company once they sign in via Open Badges teams application. 
         - _tip_: Please upload badges images instead of random images
 
-4. Client Id and client secret from Badgr
+4. Client Id and client secret from Badgr (latest guidance [here](https://www.badgr.org/app-developers/#connecting))
 	 - To get client id and client secret, please send email to Badgr support team with following details 
 		 - Mail address : support@badgr.com
 		 - Subject : <your comapny name> : Client Id and secret for Open Badges Microsoft Teams app
