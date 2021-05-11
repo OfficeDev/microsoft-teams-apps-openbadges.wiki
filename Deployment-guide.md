@@ -166,13 +166,13 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 2. Go to azure portal [here](https://portal.azure.com/) and search for your bot.
 
-3. Click on the bot in the application list. Under "Settings", click on "Add Setting".
+3. Click on the bot in the application list. Under "Configuration", click on "Add OAuth Connection Setting".
 
 4. Fill in the form as follows:
 
     a. For Name, enter "BadgrAuth". You'll use it in your bot code.
 
-    b. For Service Provider, select Generic Oauth 2. 
+    b. For Service Provider, select Oauth 2 Generic Provider. 
 
     c. For Client ID, enter the application (client) ID that Badgr team has provided.
 
